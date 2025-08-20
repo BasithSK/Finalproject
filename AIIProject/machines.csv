@@ -1,0 +1,8 @@
+Machine1,Temperature,95
+Machine1,Pressure,220
+Machine1,Vibration,0.7
+Machine2,Temperature,100
+Machine2,Pressure,0
+Machine2,Vibration,1.5
+Machine3,Temperature,90
+Machine3,Pressure,200

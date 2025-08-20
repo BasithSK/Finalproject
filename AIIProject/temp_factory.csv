@@ -1,0 +1,6 @@
+M1,Temperature,60
+M1,Pressure,100
+M1,Vibration,0.5
+M2,Temperature,120
+M2,Pressure,250
+M2,Vibration,1.5
